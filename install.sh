@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Install the AI TA client for the current user.
 #
-#   curl -fsSL https://raw.githubusercontent.com/iory/ai-ta-for-student/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/jsk-enshu/ai-ta-for-student/main/install.sh | bash
 #   ./install.sh                 # from a clone: install ta, hook, Claude Code
 #   ./install.sh <keyfile>       # ... and set a distributed key file
 #   curl ... | AITA_VERSION=v0.1.0 bash   # a released version instead of main
@@ -13,7 +13,7 @@ set -euo pipefail
 # AITA_CLIENT_TARBALL to use another.
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" 2>/dev/null && pwd || true)
 if [[ -z $HERE || ! -f $HERE/ta || ! -f $HERE/ta-prompt.md ]]; then
-  REPO=https://github.com/iory/ai-ta-for-student
+  REPO=https://github.com/jsk-enshu/ai-ta-for-student
   if [[ -n ${AITA_VERSION:-} ]]; then
     TARBALL=${AITA_CLIENT_TARBALL:-$REPO/archive/refs/tags/$AITA_VERSION.tar.gz}
   else

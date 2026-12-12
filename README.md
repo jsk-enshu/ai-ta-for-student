@@ -15,7 +15,7 @@
 ## インストール
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/iory/ai-ta-for-student/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/jsk-enshu/ai-ta-for-student/main/install.sh | bash
 source ~/.bashrc       # zsh なら source ~/.zshrc
 ta login              # 表示されたコードを github.com/login/device に入力して承認する
 ta doctor             # 接続・キー・資料の場所を確認する (全部 ✓ になればよい)
@@ -23,7 +23,7 @@ ta doctor             # 接続・キー・資料の場所を確認する (全部
 
 - 学科の PC と自分の PC など，1 人 3 台まで，それぞれの PC で `ta login` できる (PC ごとにキーが出る．同じ PC でやり直すとその PC の分だけ発行し直す．4 台目で `ta login` すると，いちばん古い PC のキーが無効になる)．
 - `install.sh` は `ta` コマンド，bash (と zsh) のフック，Python の例外を記録するフック，Claude Code (無ければ) を入れる．
-  中身を見てから入れたいときは `git clone https://github.com/iory/ai-ta-for-student` して `./install.sh` でも同じ．
+  中身を見てから入れたいときは `git clone https://github.com/jsk-enshu/ai-ta-for-student` して `./install.sh` でも同じ．
 - `ta: command not found` と出るときは `~/.local/bin` が PATH に入っていない．
   `export PATH=$HOME/.local/bin:$PATH` を `~/.bashrc` に足す (普通にログインした Ubuntu では自動で入る)．
 - 初めて起動したフォルダでは「このフォルダを信頼するか」と聞かれるので **Yes, I trust this folder** を選ぶ．
@@ -33,10 +33,10 @@ ta doctor             # 接続・キー・資料の場所を確認する (全部
 
 - `ta version` で入っている版を確かめられる (`ta doctor` の 1 行目にも出る)．変更点は [CHANGELOG.md](CHANGELOG.md)．
 - 新しい版にするには，インストールのコマンドをもう一度実行する (キーと設定はそのまま残る)．
-- 決まった版を入れるときは版を指定する (版の一覧は [Releases](https://github.com/iory/ai-ta-for-student/releases) / タグ)．
+- 決まった版を入れるときは版を指定する (版の一覧は [Releases](https://github.com/jsk-enshu/ai-ta-for-student/releases) / タグ)．
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/iory/ai-ta-for-student/main/install.sh | AITA_VERSION=v0.1.0 bash
+curl -fsSL https://raw.githubusercontent.com/jsk-enshu/ai-ta-for-student/main/install.sh | AITA_VERSION=v0.1.0 bash
 ```
 
 ## 使い方
